@@ -24,11 +24,6 @@ divertida e que a professora acompanhe o desempenho de cada um.
 - **Banco de dados:** MongoDB Atlas
 - **Hospedagem:** Netlify (site) e Render (API)
 
-## Telas
-![Página inicial](inicio.png)
-![Atividades](atividades.png)
-![Painel da professora](painel.png)
-
 ## Sobre o código
 O código-fonte é privado por segurança.
 
